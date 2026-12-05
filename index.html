@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Calixtro | Marketing & Redes Sociales</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Iconos vectoriales, tipografías y CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header>
+    <!-- BARRA DE NAVEGACIÓN --> <!-- me: m=margin, e=end (margen a la derecha, empuja hacia la izquierda) -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold nombre-marca" href="#"><i class="fa-solid fa-chart-line me-2 logo-marca"></i>Calixtro | Marketing & Redes Sociales</a>
+        
+            <!-- BOTÓN HAMBURGUESA PARA MÓVILES -->
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu-principal"
+                aria-controls="menu-principal"
+                aria-expanded="false"
+                aria-label="alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- MENÚ PRINCIPAL --> <!-- ms: m=margin, s=start (margen a la izquierda, empuja hacia la derecha) -->
+            <div class="collapse navbar-collapse id="menu-principal">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 barra-menu">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" aria-current="page" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" aria-current="page" href="productos.html">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link" aria-current="page" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>   
+</header>
+
+<main>
+<section class="hero-section py-5">
+    <div class="container">
+        <div class="row align-items-center min-vh-50 p-5">
+            <div class="col-lg-6">
+                <h1 class="display-5 fw-bold">Tu marca merece una <span class="destacado">presencia digital</span> que sí dé resultados</h1>
+                <p class="lead mt-3">Somos una agencia de marketing y redes sociales que trabaja contigo paso a paso. Unimos estrategia, diseño
+                    y campañas para que tu marca gane visibilidad y clientes.
+                </p>
+                <a class="btn btn-primary btn-lg mt-2 me-2" href="contacto.html">Agenda con nosotros</a>
+            </div>
+
+            <div class="col-lg-6">
+                <img src="img/banner.png"alt="Presentación de agencia de marketing" class="img-fluid rounded-3 shadow">
+            </div>
+        </div>    
+    </div>
+</section>
+
+<section class="areas-section py-5 bg-light">
+    <div class="container py-4">
+        <h2 class="display-6 fw-bold text-dark text-center mb-5">Nuestros Servicios</h1>
+    
+        <div class="row g-4">
+
+            <!-- TARJETA 1 -->
+            <div class="col-md-4">
+                <div class="card card-area bg-white border-0 h-100">
+                    <div class="card-body p-4">
+                        <div class="caja-icono-area mb-3">
+                            <i class="bi bi-chat-heart-fill fs-3"></i>
+                        </div>
+                        <h5 class="card-title fw-bold">Community Manager</h5>
+                        <p class="card-text mb-0 text-secondary texto-justificado">Planificamos y publicamos el contenido diario de tu marca,
+                        respondemos mensajes y comentarios, y cuidamos la conversación con tu comunidad. Así 
+                        mantienes un perfil activo, cercano y constante.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card card-area bg-white border-0 h-100">
+                    <div class="card-body p-4">
+                        <div class="caja-icono-area mb-3">
+                            <i class="bi bi-palette-fill fs-3"></i>
+                        </div>
+                        <h5 class="card-title fw-bold">Diseño</h5>
+                        <p class="card-text mb-0 text-secondary texto-justificado">Creamos piezas visuales atractivas y coherentes con la identidad
+                        de marca para feeds, historias, carruseles y campañas. Transformamos tus ideas y mensajes en
+                        gráficos claros y memorables.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card card-area bg-white border-0 h-100">
+                    <div class="card-body p-4">
+                        <div class="caja-icono-area mb-3">
+                            <i class="bi bi-megaphone-fill fs-3"></i>
+                        </div>
+                        <h5 class="card-title fw-bold">Trafficker</h5>
+                        <p class="card-text mb-0 text-secondary texto-justificado">Configuramos, segmentamos y optimizamos tus anuncios pagos en redes
+                        sociales para llegar a las personas correctas según tu objetivo. Nos enfocamos en aprovechar mejor
+                        el presupuesto.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="elegir-section py-5">
+    <div class="container py-4">
+        <h2 class="display-6 fw-bold text-white fs-1 text-center mb-5">¿Por qué elegirnos?</h2>
+
+        <div class="row g-5 text-center justify-content-center"> 
+
+                <!-- TARJETA 1 -->
+                <article class="col-md-6 col-lg-3">
+                    <div class="icono-circulo mx-auto mb-3 rounded-circle d-flex align-items-center justify-content-center">
+                        <i class="bi bi-lightbulb-fill fs-2"></i>
+                    </div>
+                    <h5 class="fw-bold text-white text-center">Estrategia con propósito</h5>
+                    <p class="mb-0 text-white texto-justificado">Publicamos con un plan claro alineado a tus objetivos,
+                    no solo por cumplir o improvisar.
+                    </p>
+                </article>
+
+                <!-- TARJETA 2 -->
+                <article class="col-md-6 col-lg-3">
+                    <div class="icono-circulo mx-auto mb-3 rounded-circle d-flex align-items-center justify-content-center">
+                        <i class="bi bi-vector-pen fs-2"></i>
+                    </div>
+                    <h5 class="fw-bold text-white text-center">Identidad visual coherente</h5>
+                    <p class="mb-0 text-white texto-justificado">Cuidamos cada pieza gráfica y cada detalle para que tu
+                    marca se vea profesional y reconocible.
+                    </p>
+                </article>
+
+                <!-- TARJETA 3 -->
+                <article class="col-md-6 col-lg-3">
+                    <div class="icono-circulo mx-auto mb-3 rounded-circle d-flex align-items-center justify-content-center">
+                        <i class="bi bi-people-fill fs-2"></i>
+                    </div>
+                    <h5 class="fw-bold text-white text-center">Acompañamiento cercano</h5>
+                    <p class="mb-0 text-white texto-justificado">Te mantenemos al tanto, escuchamos tu marca y avanzamos
+                    contigo paso a paso.
+                    </p>
+                </article>
+
+                <!-- TARJETA 4 -->
+                <article class="col-md-6 col-lg-3">
+                    <div class="icono-circulo mx-auto mb-3 rounded-circle d-flex align-items-center justify-content-center">
+                        <i class="bi bi-graph-up-arrow fs-2"></i>
+                    </div>
+                    <h5 class="fw-bold text-white text-center">Enfoque en resultados</h5>
+                    <p class="mb-0 text-white texto-justificado">Medimos lo que funciona para mejorar el alcance, la interacción
+                    y las oportunidades reales de negocio.
+                    </p>
+                </article>
+        </div>
+    </div>
+</section>
+
+<!-- VIDEO -->
+<section class="py-5 text-center">
+    <div class="container">
+        <h2 class="fw-bold mb-4">Así transformamos tus redes sociales</h2>
+        <div class="row justify-content-center my-4">
+            <div class="col-12 col-md-10 col-lg-8">
+        
+            <!-- ESTA CAJA LO AGRANDA AL ANCHO COMPLETO Y MANTIENE LA FORMA RECTANGULAR -->
+                <div class="ratio ratio-16x9 shadow rounded overflow-hidden">
+
+                    <iframe src="https://www.youtube.com/embed/TjXow6EZJKU?autoplay=1&start=34&mute=1" title="Proceso de Diseño de Experiencia de Usuario" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        <p class="text-dark mt-3">Un recorrido claro por nuestra metodología de trabajo para construir marcas activas, 
+        visuales y rentables.
+        </p>
+    </div>
+</section>
+
+<section class="alerta-section py-5 text-white">
+    <div class="container py-4">
+        <div class="row g-5 align-items-start">
+        
+            <div class="col-md-4">
+                <h3 class="fw-bold mb-4">Entregables</h3>
+                <ul class="lista-cuadrada ps-3 mb-0">
+                    <li class="mb-3">Calendario estratégico de contenidos</li>
+                    <li class="mb-3">Diseños para feed, stories y reels</li>
+                    <li class="mb-3">Campañas publicitarias segmentadas</li>
+                    <li class="mb-0">Reporte mensual de métricas y alcance</li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h3 class="fw-bold mb-4">Nuestro flujo</h3>
+                <ol class="lista-numerada ps-3 mb-0">
+                    <li class="mb-3">Auditamos tus redes actuales</li>
+                    <li class="mb-3">Definimos tu estrategia y línea gráfica</li>
+                    <li class="mb-3">Creamos piezas y activamos anuncios</li>
+                    <li class="mb-0">Optimizamos resultados cada semana</li>
+                </ol>
+            </div>
+
+            <div class="col-md-4">
+                <div class="alert alerta-destacada text-white border-0 p-4 rounded-3 mb-0" role="alert">
+                    <h5 class="alert-heading fw-bold mb-3">SmartGrowthIA</h5>
+                    <p class="mb-0 lh-base">
+                    Integramos análisis de datos e inteligencia artificial para identificar tendencias,
+                    optimizar tu pauta publicitaria y convertir tus seguidores en clientes reales.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="bg-white text-dark text-center py-5">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-6">
+                <p class="texto-azul text-uppercase fw-bold small mb-2">
+                ¿LISTO PARA DESPEGAR?
+                </p>
+                <h2 class="display-4 fw-bold text-warning mb-3">
+                Llevemos tus redes al siguiente nivel
+                </h2>
+                <p class="text-black mb-4">
+                Cuéntanos sobre tu negocio y armemos juntos la estrategia ideal para atraer más clientes.
+                </p>
+
+                <!-- Botón que envía directamente a tu página contacto.html -->
+                <a href="contacto.html" class="btn btn-warning btn-lg rounded-pill px-4 py-3 fw-bold">Contáctanos ahora
+                    <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="footer-verde text-white pt-5 pb-4">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <h5 class="fw-bold text-dark mb-3">Calixtro | Marketing & Redes Sociales</h5>
+                <p class="text-white mb-0">
+                Agencia especializada en gestión de redes sociales, diseño gráfico y publicidad digital para hacer crecer tu marca y atraer más clientes.
+                </p>
+            </div>
+
+            <div class="col-md-4 d-flex justify-content-md-center">
+                <div>
+                    <h5 class="fw-bold text-dark mb-3">Enlaces rápidos</h5>
+                    <a href="index.html" class="d-block text-white text-decoration-none mb-2">Inicio</a>
+                    <a href="nosotros.html" class="d-block text-white text-decoration-none mb-2">Nosotros</a>
+                    <a href="productos.html" class="d-block text-white text-decoration-none mb-2">Producto</a>
+                    <a href="contacto.html" class="d-block text-white text-decoration-none mb-2">Contacto</a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="fw-bold text-dark mb-3">Contacto</h5>
+                <span class="d-block text-white mb-2">
+                    <i class="bi bi-geo-alt-fill text-dark me-2"></i> Av. Petit Thouars 2249, Lince 15046, Lima
+                </span>
+                <span class="d-block text-white mb-2">
+                    <i class="bi bi-telephone-fill text-dark me-2"></i> +51 999 666 333
+                </span>
+                <span class="d-block text-white mb-3">
+                    <i class="bi bi-envelope-fill text-dark me-2"></i> contacto@calixtro_marketing.pe
+                </span>
+
+                <div class="d-flex gap-3 fs-5">
+                <a href="https://facebook.com" target="_blank" class="text-white d-inline-flex align-items-center" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" class="text-white d-inline-flex align-items-center" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="text-white d-inline-flex align-items-center" aria-label="LinkedIn">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://youtube.com" target="_blank" class="text-white d-inline-flex align-items-center" aria-label="YouTube">
+                    <i class="bi bi-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <hr class="border-secondary my-4">
+    <p class="text-center text-white-50 small mb-0">
+    &copy; 2026 Calixtro | Marketing & Redes Sociales. Todos los derechos reservados.
+    </p>
+
+    </div>
+</footer>
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
