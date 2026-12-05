@@ -1,0 +1,211 @@
+:root{
+  --coral: #FF6B6B; --amarillo: #FFD93D; --jade: #6BCB77;
+  --azul: #4D96FF; --rosa: #FF6FB5; --blanco:#ffffff;
+  --negro: #000000; --sombra: 0 6px 18px rgba(41, 34, 58, 0.15);   
+}
+
+*{ box-sizing:border-box; margin:0; padding:0;
+}
+
+.navbar {
+    background-color: var(--jade);
+    letter-spacing: 1px;
+}
+
+.barra-menu {
+    color: var(--blanco);
+}
+
+.logo-marca {
+    color: var(--rosa);
+}
+
+
+.nombre-marca{
+    color: var(--negro);
+    --bs-navbar-brand-hover-color: var(--negro);
+}
+
+.nav-item .nav-link {
+    font-weight: 700;
+}
+
+.navbar-nav {
+    --bs-nav-link-hover-color: var(--amarillo);
+}
+
+.barra-menu:hover,
+.barra-menu:focus {
+    color: var(--amarillo);
+}
+
+.navbar-toggler {
+    color:#ff0000;
+}
+
+.header{
+    position:sticky; top:0; z-index:100;          
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #6bcb78bf 0%, #6BCB77 100%);
+    color: rgb(255, 255, 255);
+    padding: 80px 20px;
+        }
+
+.areas-section {
+    background-color: #ffffff;
+}
+
+.destacado {
+    background-color: #FF6FB5;
+}
+
+.elegir-section {
+    background-color: #6BCB77;
+}
+
+.icono-destacado {
+    font-size: 3rem;
+    color: #0d6efd;
+}
+
+.texto-justificado {
+    text-align: justify;
+    text-justify: inter-word; /* Distribuye el espacio de forma pareja entre palabras */
+}
+
+/* NUESTROS SERVICIOS */
+.caja-icono-area {
+    color: #4D96FF;            /* Color del icono */
+}
+
+.card-area:hover {
+    transform: translateY(-6px);
+    border-color: #ff69b4; /* El borde se vuelve rosado brillante */
+    box-shadow: 0 15px 35px rgba(255, 105, 180, 0.25); /* Resplandor rosado alrededor */
+}
+
+/* ¿POR QUÉ ELEGIRNOS? */
+.icono-circulo {
+    width: 85px;
+    height: 85px;
+    background-color: #ffffff; /* Fondo  */
+    border: 6px solid #FFD93D;   /* Borde */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: #FF6FB5; /* Color del icono */
+}
+
+/* ¿POR QUÉ ELEGIRNOS? */
+.alerta-section {
+    background-color: var(--jade); /* Puedes cambiarlo por el color de tu marca si deseas */
+}
+
+.lista-cuadrada {
+    list-style-type: square;
+}
+
+.lista-cuadrada li,
+.lista-numerada li {
+    font-size: 1.05rem;
+}
+
+.alerta-destacada {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-left: 13px solid #4D96FF !important;
+    box-shadow: 0 12px 30px rgba(77, 150, 255, 0.45);
+}
+
+.texto-azul {
+    color: #4D96FF;
+    letter-spacing: 1.5px;
+}
+
+.footer-verde {
+    background-color: var(--jade);
+}
+
+.hero-nosotros, .hero-productos, .hero-contacto {
+    min-height: 400px;
+    background: linear-gradient(rgba(46, 111, 64, 0.75), rgba(46, 111, 64, 0.75)), 
+    url('../img/banner.png');
+    background-size: cover;  
+    background-position: center;
+}
+
+.historia-section {
+    background-color: var(--blanco);
+}
+
+.marco-imagen {
+    transform: rotate(-1.5deg);
+    transition: transform 0.3s ease;
+}
+
+.marco-imagen:hover {
+    transform: rotate(0deg);
+}
+
+.filosofia-section, .formulario-section {
+    background-color: #6BCB77;
+}
+
+.color-contacto {
+    color:#FF6FB5;
+}
+
+.form-container {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    max-width: 700px;
+    width: 100%;
+    margin: auto;
+}
+
+.mapa {
+    width: 100%;
+    height: 400px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 6px solid #FFD93D;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.card-paquete {
+    background-color: #f1f1f1;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-paquete:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px #FF6FB5;
+}
+
+.img-paquete {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+    filter: brightness(.75);
+    }
+
+.carrusel-section {
+    background-color: var(--jade);
+}
+
